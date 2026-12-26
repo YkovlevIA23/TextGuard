@@ -1,0 +1,14 @@
+torch
+transformers
+accelerate
+sentence-transformers
+scikit-learn
+pandas
+numpy
+faiss-cpu
+pypdf
+python-docx
+customtkinter
+matplotlib
+seaborn
+lime
